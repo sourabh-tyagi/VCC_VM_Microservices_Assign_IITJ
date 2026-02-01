@@ -44,3 +44,18 @@ cd facility-service
 npm install
 node index.js
 
+### Student Service
+```bash
+cd student-service
+npm install
+node index.js
+
+## Testing
+Test Facility Service (from student-vm)
+curl http://10.0.0.2:3000/AllFacilities
+curl http://10.0.0.2:3000/facility/{id}
+
+Test Student Service (from student-vm)
+curl http://localhost:4000/student-info
+
+
